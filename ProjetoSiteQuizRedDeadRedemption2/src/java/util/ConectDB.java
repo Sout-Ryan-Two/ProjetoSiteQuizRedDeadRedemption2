@@ -17,7 +17,7 @@ public class ConectDB {
         Connection conexao=null;
         try{
             Class.forName("com.mysql.jdbc.Driver");                 
-            conexao = DriverManager.getConnection("jdbc:mysql://localhost:3306/pesquisabd","root","");
+            conexao = DriverManager.getConnection("jdbc:mysql://localhost:3306/projetositequizreddeadredemption2","root","");
             return conexao;
         }catch( SQLException ex){
             System.out.println("error: " + ex);
