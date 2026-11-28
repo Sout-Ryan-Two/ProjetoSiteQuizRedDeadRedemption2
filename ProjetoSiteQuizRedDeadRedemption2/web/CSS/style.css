@@ -3,22 +3,12 @@ Click nbfs://nbhost/SystemFileSystem/Templates/Licenses/license-default.txt to c
 Click nbfs://nbhost/SystemFileSystem/Templates/JSP_Servlet/CascadeStyleSheet.css to edit this template
 */
 /* 
-    Created on : 24 de nov. de 2026, 22:23:44
+    Created on : 28 de nov. de 2026, 19:16:13
     Author     : souto
 */
-* {
-    margin: 0;
-    padding: 0;
-    box-sizing: border-box;
-}
 
 body {
-    background: url('../Imagens/RDR2 background 2.jpg');
-    background-size: cover;
-    background-attachment: fixed;
-    background-position: center;
-    background-repeat: no-repeat;
-    min-height: 100vh;
+    background-image: url('../Imagens/RDR2 background 2.jpg');
 }
 
 header {
@@ -30,10 +20,11 @@ header {
 }
 
 .RDR2 {
-    max-width: 600px; /* Ajuste o tamanho da logo conforme preferir */
+    max-width: 300px; /* Ajuste o tamanho da logo conforme preferir */
     height: auto;     /* Mantém a proporção da imagem sem distorcer */
 }
 
+/* Centraliza a div1 exatamente no meio da tela */
 main {
     display: flex;
     justify-content: center; /* Centraliza na horizontal */
@@ -41,6 +32,7 @@ main {
     min-height: 80vh;        /* Dá altura ao main para que a centralização vertical funcione */
 }
 
+/* Estilização da caixa de texto */
 .div1 {
     background-color: rgba(0, 0, 0, 0.7); /* Preto com 70% de opacidade */
     border-radius: 15px;                  /* Bordas arredondadas */
@@ -49,6 +41,11 @@ main {
     width: 90%;                           /* Garante que fique responsivo em telas menores */
 }
 
+/* Ajuste opcional no parágrafo para melhorar a leitura */
 .descricao {
-    color: white;
+    color: #ffffff;
+    font-size: 1.1rem;
+    line-height: 1.6;
+    text-align: center;
 }
+

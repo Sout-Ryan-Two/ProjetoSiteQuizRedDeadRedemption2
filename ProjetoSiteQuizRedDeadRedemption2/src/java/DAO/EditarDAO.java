@@ -8,6 +8,6 @@ package DAO;
  *
  * @author souto
  */
-public class CRUD {
+public class EditarDAO {
     
 }
