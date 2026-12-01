@@ -9,39 +9,45 @@ Click nbfs://nbhost/SystemFileSystem/Templates/JSP_Servlet/CascadeStyleSheet.css
 
 body {
     background-image: url('../Imagens/RDR2 background 2.jpg');
+
 }
 
 header {
     display: flex;
-    justify-content: center; /* Centraliza na horizontal */
-    align-items: center;     /* Centraliza na vertical */
+    justify-content: center; 
+    align-items: center;     
     width: 100%;
-    padding: 15px 0;         /* Dá um respiro em cima e embaixo (opcional) */
+    padding: 15px 0;         
 }
 
 .RDR2 {
-    max-width: 300px; /* Ajuste o tamanho da logo conforme preferir */
-    height: auto;     /* Mantém a proporção da imagem sem distorcer */
+    max-width: 600px; 
+    height: auto;     
 }
 
-/* Centraliza a div1 exatamente no meio da tela */
 main {
     display: flex;
-    justify-content: center; /* Centraliza na horizontal */
-    align-items: center;     /* Centraliza na vertical */
-    min-height: 80vh;        /* Dá altura ao main para que a centralização vertical funcione */
+    justify-content: center; 
+    align-items: center;     
+    min-height: 80vh;
+    flex-direction: column;
 }
 
-/* Estilização da caixa de texto */
 .div1 {
-    background-color: rgba(0, 0, 0, 0.7); /* Preto com 70% de opacidade */
-    border-radius: 15px;                  /* Bordas arredondadas */
-    padding: 25px;                        /* Espaçamento interno para o texto não colar nas bordas */
-    max-width: 800px;                     /* Limita a largura para formar um bloco harmonioso */
-    width: 90%;                           /* Garante que fique responsivo em telas menores */
+    background-color: rgba(0, 0, 0, 0.7); 
+    border-radius: 15px;                  
+    padding: 15px;                        
+    max-width: 800px;                     
+    width: 90%;
+    margin-bottom: 30px;
 }
 
-/* Ajuste opcional no parágrafo para melhorar a leitura */
+.div1 > h1 {
+    
+    color: white;
+    
+}
+
 .descricao {
     color: #ffffff;
     font-size: 1.1rem;
@@ -49,3 +55,24 @@ main {
     text-align: center;
 }
 
+.menubt {
+    display: inline-block;
+    background-color: #8b0000;      
+    color: black;                 
+    text-decoration: none;          
+    font-size: 1.2rem;
+    font-weight: bold;
+    letter-spacing: 2px;            
+    text-transform: uppercase;      
+    padding: 12px 35px;             
+    border: 2px solid #1a1a1a;      
+    border-radius: 8px;             
+    box-shadow: 0 4px 10px rgba(0, 0, 0, 0.6); 
+    transition: all 0.3s ease;
+}
+
+.menubt:hover {
+    background-color: #cc0000;      
+    transform: scale(1.05);         
+    box-shadow: 0 6px 15px rgba(0, 0, 0, 0.8);
+}
