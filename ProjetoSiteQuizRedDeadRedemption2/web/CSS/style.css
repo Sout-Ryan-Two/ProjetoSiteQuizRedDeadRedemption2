@@ -443,3 +443,54 @@ main {
         grid-template-columns: 1fr;
     }
 }
+
+/* Subtítulo com o total de participantes */
+.subtitulo-estatistica {
+    text-align: center;
+    font-size: 1.15rem;
+    color: #e6e6e6;
+    margin-bottom: 25px;
+}
+
+.subtitulo-estatistica strong {
+    color: #ff4d4d;
+    font-size: 1.3rem;
+}
+
+/* Ajustes específicos da tabela de estatísticas */
+.tabela-estatistica .coluna-pergunta {
+    text-align: left;
+    font-weight: bold;
+    color: #ffffff;
+    min-width: 240px;
+}
+
+.texto-opcao {
+    display: block;
+    font-size: 0.9rem;
+    color: #cccccc;
+    margin-bottom: 4px;
+}
+
+.valor-porcentagem {
+    display: block;
+    font-size: 1.2rem;
+    color: #ff4d4d;
+}
+
+.qtd-votos {
+    display: block;
+    font-size: 0.78rem;
+    color: #999999;
+}
+
+/* Destaque sutil na alternativa correta */
+.resposta-correta {
+    background-color: rgba(46, 139, 87, 0.22);
+    border-left: 2px solid #2e8b57;
+    border-right: 2px solid #2e8b57;
+}
+
+.resposta-correta .valor-porcentagem {
+    color: #5cd685;
+}

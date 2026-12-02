@@ -77,8 +77,8 @@
                                <td><%= resp7 %></td>
                                <td><%= resp8 %></td>
                                <td class="celula-acoes">
-                                   <a href="editarpesquisa.jsp?id=<%= id %>" class="btn-acao btn-editar">Editar</a>
-                                   <a href="excluirpesquisa.jsp?nome=<%= nome %>" class="btn-acao btn-excluir">Excluir</a>
+                                    <a href="editarpesquisa.jsp?id=<%= id %>" class="btn-acao btn-editar">Editar</a>
+                                    <a href="excluir.jsp?id=<%= id %>" class="btn-acao btn-excluir" onclick="return confirm('Tem a certeza que deseja excluir o registo de <%= nome %>?');">Excluir</a>
                                </td>
                            </tr>    
                            <% 

@@ -15,22 +15,17 @@ import util.ConectDB;
 public class ExcluirDAO {
     Connection conexao;
     PreparedStatement sql;
-    
-    public boolean Excluir(String nm) throws ClassNotFoundException{
-        try{  
-        conexao=ConectDB.conectar();
-        sql=conexao.prepareStatement("delete from cadastro where nome= ?");
-        sql.setString(1, nm);
-        if (sql.executeUpdate()>0){
-          return true;
-        }
-        else{
+
+    public boolean Excluir(int id) throws ClassNotFoundException {
+        try {
+            conexao = ConectDB.conectar();
+            sql = conexao.prepareStatement("DELETE FROM cadastro WHERE id = ?");
+            sql.setInt(1, id);
+            
+            return sql.executeUpdate() > 0;
+        } catch (SQLException e) {
+            System.out.println("Erro ao excluir: " + e.getMessage());
             return false;
         }
-      }
-      catch (SQLException e){
-          System.out.println("Erro: "+e);
-          return false;
-      }
     }
 }
