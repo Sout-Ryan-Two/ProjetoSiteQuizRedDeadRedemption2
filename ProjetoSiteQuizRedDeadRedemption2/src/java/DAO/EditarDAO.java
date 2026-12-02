@@ -12,11 +12,10 @@ import util.ConectDB;
  *
  * @author souto
  */
-public class EditarDAO {
+public class EditarDAO {    
     
-    public EditarDAO(){
-        
-    }
+    public EditarDAO(){       
+    }  
     
     Connection conexao;
     PreparedStatement sql;
