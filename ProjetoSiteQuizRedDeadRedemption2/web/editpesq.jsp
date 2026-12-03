@@ -34,7 +34,7 @@
 
         <div class="tela-centralizada">
             <div class="resultado-box">
-                <% if (atualizado) { %>d
+                <% if (atualizado) { %>
                     <h1>Alteração Efetuada!</h1>
                     <p class="mensagem-resultado">
                         Os dados de <strong><%= nome %></strong> foram atualizados com sucesso.
