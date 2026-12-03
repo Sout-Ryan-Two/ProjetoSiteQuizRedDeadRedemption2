@@ -12,10 +12,8 @@
 <html>
     <head>
         <meta http-equiv="Content-Type" content="text/html; charset=UTF-8">
-        <title>[Listar]Quiz - Red Dead Redemption 2</title>
-        
-        <link rel="shortcut icon" href="Imagens/red_dead_redemption_PNG60.png" type="image/x-icon">
-        
+        <title>[Listar]Quiz - Red Dead Redemption 2</title>        
+        <link rel="shortcut icon" href="Imagens/red_dead_redemption_PNG60.png" type="image/x-icon">       
         <link rel="stylesheet" href="CSS/style.css">
     </head>
     <body>

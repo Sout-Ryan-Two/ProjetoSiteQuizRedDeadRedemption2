@@ -19,7 +19,6 @@
     </head>
     <body>
         <%
-            // Matriz [8 perguntas][4 alternativas] para contar os votos
             int[][] contagem = new int[8][4];
             int totalParticipantes = 0;
 
@@ -45,7 +44,6 @@
                 {"FBI", "Pinkerton", "Marshals", "O'Driscolls"}
             };
 
-            // Gabarito (índice 0 a 3) para destacar a resposta certa na tabela
             int[] gabarito = {1, 0, 2, 3, 1, 2, 0, 1};
 
             try {

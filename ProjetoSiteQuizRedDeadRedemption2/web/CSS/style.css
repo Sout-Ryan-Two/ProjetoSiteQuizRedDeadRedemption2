@@ -397,7 +397,6 @@ main {
     border: 1px solid #ff4d4d;
 }
 
-/* Grade em 2 colunas para as 8 respostas na tela de Edição */
 .grade-respostas {
     display: grid;
     grid-template-columns: 1fr 1fr;
@@ -411,7 +410,6 @@ main {
     margin-bottom: 6px;
 }
 
-/* Estiliza o menu suspenso (<select>) no tema escuro RDR2 */
 .select-rdr {
     width: 100%;
     padding: 10px 12px;
@@ -431,20 +429,17 @@ main {
     background-color: rgba(255, 255, 255, 0.16);
 }
 
-/* Fundo escuro para a lista de opções quando o select abre */
 .select-rdr option {
     background-color: #1a1a1a;
     color: #ffffff;
 }
 
-/* Em telas pequenas (celular), volta para 1 coluna */
 @media (max-width: 650px) {
     .grade-respostas {
         grid-template-columns: 1fr;
     }
 }
 
-/* Subtítulo com o total de participantes */
 .subtitulo-estatistica {
     text-align: center;
     font-size: 1.15rem;
@@ -457,7 +452,6 @@ main {
     font-size: 1.3rem;
 }
 
-/* Ajustes específicos da tabela de estatísticas */
 .tabela-estatistica .coluna-pergunta {
     text-align: left;
     font-weight: bold;
@@ -484,7 +478,6 @@ main {
     color: #999999;
 }
 
-/* Destaque sutil na alternativa correta */
 .resposta-correta {
     background-color: rgba(46, 139, 87, 0.22);
     border-left: 2px solid #2e8b57;
